@@ -1,3 +1,4 @@
+```
 root@:/usr/ports/databases/postgresql10-server # pkg install postgresql10-server-10.5
 Updating FreeBSD repository catalogue...
 FreeBSD repository is up to date.
@@ -160,3 +161,5 @@ To run PostgreSQL at startup, add
 root@:/usr/ports/databases/postgresql10-server # 
 Makefile            files/              pkg-install-server  pkg-plist-contrib   pkg-plist-plpython  pkg-plist-server    
 distinfo            pkg-descr           pkg-plist-client    pkg-plist-plperl    pkg-plist-pltcl   
+
+```
