@@ -1,3 +1,4 @@
+```
 # service postgresql initdb
 The files belonging to this database system will be owned by user "postgres".
 This user must also own the server process.
@@ -25,3 +26,4 @@ Success. You can now start the database server using:
 
     /usr/local/bin/pg_ctl -D /var/db/postgres/data10 -l logfile start
 
+```
