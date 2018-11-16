@@ -4,6 +4,12 @@
 
 Needed if you want to switch from normal user to root
 
+2) List all users
+
+```
+awk -F":" '{print $1}' /etc/passwd
+awk -F":" '{print $1}' /etc/group
+```
 
 
 -----------------------------------------------------
